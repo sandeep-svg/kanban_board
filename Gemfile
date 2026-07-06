@@ -54,4 +54,4 @@ group :development do
 end
 
 # Vite for Rails (required by some Rails features)
-gem "vite_rails", "~> 3.10"
+gem "vite_rails", "~> 3.11"
